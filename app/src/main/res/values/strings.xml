@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kartu Pelajar</string>
+
+    <string-array name="daftar_prodi">
+        <item>Pilih Program Studi...</item>
+        <item>Teknik Informatika</item>
+        <item>Sistem Informasi</item>
+        <item>Ilmu Komputer</item>
+        <item>Teknik Elektro</item>
+    </string-array>
+</resources>
