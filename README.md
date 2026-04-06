@@ -12,6 +12,3 @@ Aplikasi Android sederhana berbasis Kotlin yang dirancang untuk mensimulasikan p
 * **Bahasa Pemrograman:** Kotlin
 * **Desain Antarmuka:** XML Layouts (LinearLayout, CardView)
 * **Arsitektur:** Pemisahan file logika (.kt) dan file desain (.xml) sesuai *best practice* Android.
-
----
-*Dibuat untuk memenuhi Tugas Mobile Programming.*
